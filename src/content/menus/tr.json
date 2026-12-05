@@ -1,0 +1,394 @@
+{
+  "header": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/",
+      "type": "emergency",
+      "children": [
+        {
+          "label": "Ekran çerçevesi tamiri",
+          "href": "/services/ekran-cercevesi-tamiri/"
+        },
+        {
+          "label": "Ekran görüntü sorunu",
+          "href": "/services/ekran-goruntu-sorunu/"
+        },
+        {
+          "label": "Işık sızması onarımı",
+          "href": "/services/isik-sizmasi-onarimi/"
+        },
+        {
+          "label": "Ekran menteşe tamiri",
+          "href": "/services/ekran-mentese-tamiri/"
+        },
+        {
+          "label": "Dokunmatik ekran onarımı",
+          "href": "/services/dokunmatik-ekran-onarimi/"
+        },
+        {
+          "label": "Laptop ekran bakımı",
+          "href": "/services/laptop-ekran-bakimi/"
+        },
+        {
+          "label": "Kırık panel değişimi",
+          "href": "/services/kirik-panel-degisimi/"
+        },
+        {
+          "label": "Laptop ekran tamiri",
+          "href": "/services/laptop-ekran-tamiri/"
+        },
+        {
+          "label": "Laptop ekran değişimi",
+          "href": "/services/laptop-ekran-degisimi/"
+        },
+        {
+          "label": "Ekran leke ve çizik onarımı",
+          "href": "/services/ekran-leke-ve-cizik-onarimi/"
+        },
+        {
+          "label": "Ekran flex kablo değişimi",
+          "href": "/services/ekran-flex-kablo-degisimi/"
+        }
+      ]
+    },
+    {
+      "label": "Onarımlar ve Kurulumlar",
+      "href": "/services/",
+      "type": "repairs",
+      "children": [
+        {
+          "label": "Ekran çerçevesi tamiri",
+          "href": "/services/ekran-cercevesi-tamiri/",
+          "children": [
+            {
+              "label": "Çerçeve değişimi",
+              "href": "/services/ekran-cercevesi-tamiri/#cerceve-degisimi"
+            },
+            {
+              "label": "Bezel tamiri",
+              "href": "/services/ekran-cercevesi-tamiri/#bezel-tamiri"
+            },
+            {
+              "label": "Köşe onarımı",
+              "href": "/services/ekran-cercevesi-tamiri/#kose-onarimi"
+            },
+            {
+              "label": "Çerçeve yapıştırma",
+              "href": "/services/ekran-cercevesi-tamiri/#cerceve-yapistirma"
+            },
+            {
+              "label": "Ekran montajı",
+              "href": "/services/ekran-cercevesi-tamiri/#ekran-montaji"
+            }
+          ]
+        },
+        {
+          "label": "Ekran görüntü sorunu",
+          "href": "/services/ekran-goruntu-sorunu/",
+          "children": [
+            {
+              "label": "Görüntü yok",
+              "href": "/services/ekran-goruntu-sorunu/#goruntu-yok"
+            },
+            {
+              "label": "Beyaz ekran",
+              "href": "/services/ekran-goruntu-sorunu/#beyaz-ekran"
+            },
+            {
+              "label": "Titreme",
+              "href": "/services/ekran-goruntu-sorunu/#titreme"
+            },
+            {
+              "label": "Renk bozulması",
+              "href": "/services/ekran-goruntu-sorunu/#renk-bozulmasi"
+            },
+            {
+              "label": "Ekran testi",
+              "href": "/services/ekran-goruntu-sorunu/#ekran-testi"
+            }
+          ]
+        },
+        {
+          "label": "Işık sızması onarımı",
+          "href": "/services/isik-sizmasi-onarimi/",
+          "children": [
+            {
+              "label": "Işık sızması",
+              "href": "/services/isik-sizmasi-onarimi/#isik-sizmasi"
+            },
+            {
+              "label": "Panel contası",
+              "href": "/services/isik-sizmasi-onarimi/#panel-contasi"
+            },
+            {
+              "label": "Çerçeve baskısı",
+              "href": "/services/isik-sizmasi-onarimi/#cerceve-baskisi"
+            },
+            {
+              "label": "Arka ışık",
+              "href": "/services/isik-sizmasi-onarimi/#arka-isik"
+            },
+            {
+              "label": "Ekran testi",
+              "href": "/services/isik-sizmasi-onarimi/#ekran-testi"
+            }
+          ]
+        },
+        {
+          "label": "Ekran menteşe tamiri",
+          "href": "/services/ekran-mentese-tamiri/",
+          "children": [
+            {
+              "label": "Menteşe değişimi",
+              "href": "/services/ekran-mentese-tamiri/#mentese-degisimi"
+            },
+            {
+              "label": "Menteşe sıkma",
+              "href": "/services/ekran-mentese-tamiri/#mentese-sikma"
+            },
+            {
+              "label": "Kapak ayarı",
+              "href": "/services/ekran-mentese-tamiri/#kapak-ayari"
+            },
+            {
+              "label": "Ekran salınımı",
+              "href": "/services/ekran-mentese-tamiri/#ekran-salinimi"
+            },
+            {
+              "label": "Gövde onarımı",
+              "href": "/services/ekran-mentese-tamiri/#govde-onarimi"
+            }
+          ]
+        },
+        {
+          "label": "Dokunmatik ekran onarımı",
+          "href": "/services/dokunmatik-ekran-onarimi/",
+          "children": [
+            {
+              "label": "Dokunmatik panel",
+              "href": "/services/dokunmatik-ekran-onarimi/#dokunmatik-panel"
+            },
+            {
+              "label": "Dokunmatik cam",
+              "href": "/services/dokunmatik-ekran-onarimi/#dokunmatik-cam"
+            },
+            {
+              "label": "Kalibrasyon",
+              "href": "/services/dokunmatik-ekran-onarimi/#kalibrasyon"
+            },
+            {
+              "label": "Dokunma tepkisi",
+              "href": "/services/dokunmatik-ekran-onarimi/#dokunma-tepkisi"
+            },
+            {
+              "label": "Ekran testi",
+              "href": "/services/dokunmatik-ekran-onarimi/#ekran-testi"
+            }
+          ]
+        },
+        {
+          "label": "Laptop ekran bakımı",
+          "href": "/services/laptop-ekran-bakimi/",
+          "children": [
+            {
+              "label": "Ekran temizliği",
+              "href": "/services/laptop-ekran-bakimi/#ekran-temizligi"
+            },
+            {
+              "label": "Toz temizliği",
+              "href": "/services/laptop-ekran-bakimi/#toz-temizligi"
+            },
+            {
+              "label": "Panel kontrolü",
+              "href": "/services/laptop-ekran-bakimi/#panel-kontrolu"
+            },
+            {
+              "label": "Kablo kontrolü",
+              "href": "/services/laptop-ekran-bakimi/#kablo-kontrolu"
+            },
+            {
+              "label": "Menteşe bakımı",
+              "href": "/services/laptop-ekran-bakimi/#mentese-bakimi"
+            }
+          ]
+        },
+        {
+          "label": "Kırık panel değişimi",
+          "href": "/services/kirik-panel-degisimi/",
+          "children": [
+            {
+              "label": "Çatlak panel",
+              "href": "/services/kirik-panel-degisimi/#catlak-panel"
+            },
+            {
+              "label": "Kırık LCD panel",
+              "href": "/services/kirik-panel-degisimi/#kirik-lcd-panel"
+            },
+            {
+              "label": "Kırık LED panel",
+              "href": "/services/kirik-panel-degisimi/#kirik-led-panel"
+            },
+            {
+              "label": "Panel sökme takma",
+              "href": "/services/kirik-panel-degisimi/#panel-sokme-takma"
+            },
+            {
+              "label": "Cam kırığı onarımı",
+              "href": "/services/kirik-panel-degisimi/#cam-kirigi-onarimi"
+            }
+          ]
+        },
+        {
+          "label": "Laptop ekran tamiri",
+          "href": "/services/laptop-ekran-tamiri/",
+          "children": [
+            {
+              "label": "Ekran değişimi",
+              "href": "/services/laptop-ekran-tamiri/#ekran-degisimi"
+            },
+            {
+              "label": "Işık sızması onarımı",
+              "href": "/services/laptop-ekran-tamiri/#isik-sizmasi-onarimi"
+            },
+            {
+              "label": "Kırık panel değişimi",
+              "href": "/services/laptop-ekran-tamiri/#kirik-panel-degisimi"
+            },
+            {
+              "label": "Dokunmatik ekran onarımı",
+              "href": "/services/laptop-ekran-tamiri/#dokunmatik-ekran-onarimi"
+            },
+            {
+              "label": "Ekran menteşe tamiri",
+              "href": "/services/laptop-ekran-tamiri/#ekran-mentese-tamiri"
+            }
+          ]
+        },
+        {
+          "label": "Laptop ekran değişimi",
+          "href": "/services/laptop-ekran-degisimi/",
+          "children": [
+            {
+              "label": "Orijinal panel seçimi",
+              "href": "/services/laptop-ekran-degisimi/#orijinal-panel-secimi"
+            },
+            {
+              "label": "LED panel değişimi",
+              "href": "/services/laptop-ekran-degisimi/#led-panel-degisimi"
+            },
+            {
+              "label": "IPS panel değişimi",
+              "href": "/services/laptop-ekran-degisimi/#ips-panel-degisimi"
+            },
+            {
+              "label": "Ekran yapıştırma",
+              "href": "/services/laptop-ekran-degisimi/#ekran-yapistirma"
+            },
+            {
+              "label": "Panel testi",
+              "href": "/services/laptop-ekran-degisimi/#panel-testi"
+            }
+          ]
+        },
+        {
+          "label": "Ekran leke ve çizik onarımı",
+          "href": "/services/ekran-leke-ve-cizik-onarimi/",
+          "children": [
+            {
+              "label": "Leke temizliği",
+              "href": "/services/ekran-leke-ve-cizik-onarimi/#leke-temizligi"
+            },
+            {
+              "label": "Yüzeysel çizik",
+              "href": "/services/ekran-leke-ve-cizik-onarimi/#yuzeysel-cizik"
+            },
+            {
+              "label": "Derin çizik",
+              "href": "/services/ekran-leke-ve-cizik-onarimi/#derin-cizik"
+            },
+            {
+              "label": "Panel parlatma",
+              "href": "/services/ekran-leke-ve-cizik-onarimi/#panel-parlatma"
+            },
+            {
+              "label": "Yüzey bakımı",
+              "href": "/services/ekran-leke-ve-cizik-onarimi/#yuzey-bakimi"
+            }
+          ]
+        },
+        {
+          "label": "Ekran flex kablo değişimi",
+          "href": "/services/ekran-flex-kablo-degisimi/",
+          "children": [
+            {
+              "label": "Flex kablo",
+              "href": "/services/ekran-flex-kablo-degisimi/#flex-kablo"
+            },
+            {
+              "label": "Ekran kablosu",
+              "href": "/services/ekran-flex-kablo-degisimi/#ekran-kablosu"
+            },
+            {
+              "label": "Konnektör onarımı",
+              "href": "/services/ekran-flex-kablo-degisimi/#konnektor-onarimi"
+            },
+            {
+              "label": "Kablo testi",
+              "href": "/services/ekran-flex-kablo-degisimi/#kablo-testi"
+            },
+            {
+              "label": "Görüntü kesintisi",
+              "href": "/services/ekran-flex-kablo-degisimi/#goruntu-kesintisi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/",
+      "type": "about",
+      "children": [
+        {
+          "label": "Bize Ulaşın",
+          "href": "/contact/"
+        },
+        {
+          "label": "Hakkımızda",
+          "href": "/about/"
+        },
+        {
+          "label": "Haberler ve Güncellemeler",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "Tüm İşlemler",
+      "href": "/services/",
+      "type": "allTrades"
+    }
+  ],
+  "footer": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/"
+    },
+    {
+      "label": "Hizmetlerimiz",
+      "href": "/services/"
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/"
+    },
+    {
+      "label": "Haberler",
+      "href": "/blog/"
+    },
+    {
+      "label": "Bize Ulaşın",
+      "href": "/contact/"
+    }
+  ]
+}

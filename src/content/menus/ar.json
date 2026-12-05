@@ -1,0 +1,394 @@
+{
+  "header": [
+    {
+      "label": "إصلاحات الطوارئ",
+      "href": "/services/",
+      "type": "emergency",
+      "children": [
+        {
+          "label": "إصلاح إطار الشاشة",
+          "href": "/services/ekran-cercevesi-tamiri/"
+        },
+        {
+          "label": "مشكلة عرض الشاشة",
+          "href": "/services/ekran-goruntu-sorunu/"
+        },
+        {
+          "label": "إصلاح تسرب الضوء",
+          "href": "/services/isik-sizmasi-onarimi/"
+        },
+        {
+          "label": "إصلاح مفصل الشاشة",
+          "href": "/services/ekran-mentese-tamiri/"
+        },
+        {
+          "label": "إصلاح الشاشة اللمسية",
+          "href": "/services/dokunmatik-ekran-onarimi/"
+        },
+        {
+          "label": "صيانة شاشة اللابتوب",
+          "href": "/services/laptop-ekran-bakimi/"
+        },
+        {
+          "label": "استبدال اللوحة المكسورة",
+          "href": "/services/kirik-panel-degisimi/"
+        },
+        {
+          "label": "إصلاح شاشة اللابتوب",
+          "href": "/services/laptop-ekran-tamiri/"
+        },
+        {
+          "label": "استبدال شاشة اللابتوب",
+          "href": "/services/laptop-ekran-degisimi/"
+        },
+        {
+          "label": "إصلاح بقع وخدوش الشاشة",
+          "href": "/services/ekran-leke-ve-cizik-onarimi/"
+        },
+        {
+          "label": "استبدال كابل فليكس الشاشة",
+          "href": "/services/ekran-flex-kablo-degisimi/"
+        }
+      ]
+    },
+    {
+      "label": "الإصلاحات والتركيبات",
+      "href": "/services/",
+      "type": "repairs",
+      "children": [
+        {
+          "label": "إصلاح إطار الشاشة",
+          "href": "/services/ekran-cercevesi-tamiri/",
+          "children": [
+            {
+              "label": "استبدال الإطار",
+              "href": "/services/ekran-cercevesi-tamiri/#sub-1"
+            },
+            {
+              "label": "إصلاح إطار الشاشة",
+              "href": "/services/ekran-cercevesi-tamiri/#sub-2"
+            },
+            {
+              "label": "إصلاح الزاوية",
+              "href": "/services/ekran-cercevesi-tamiri/#sub-3"
+            },
+            {
+              "label": "لصق الإطار",
+              "href": "/services/ekran-cercevesi-tamiri/#sub-4"
+            },
+            {
+              "label": "تركيب الشاشة",
+              "href": "/services/ekran-cercevesi-tamiri/#sub-5"
+            }
+          ]
+        },
+        {
+          "label": "مشكلة عرض الشاشة",
+          "href": "/services/ekran-goruntu-sorunu/",
+          "children": [
+            {
+              "label": "لا صورة",
+              "href": "/services/ekran-goruntu-sorunu/#sub-1"
+            },
+            {
+              "label": "شاشة بيضاء",
+              "href": "/services/ekran-goruntu-sorunu/#sub-2"
+            },
+            {
+              "label": "اهتزاز",
+              "href": "/services/ekran-goruntu-sorunu/#sub-3"
+            },
+            {
+              "label": "تشوه الألوان",
+              "href": "/services/ekran-goruntu-sorunu/#sub-4"
+            },
+            {
+              "label": "اختبار الشاشة",
+              "href": "/services/ekran-goruntu-sorunu/#sub-5"
+            }
+          ]
+        },
+        {
+          "label": "إصلاح تسرب الضوء",
+          "href": "/services/isik-sizmasi-onarimi/",
+          "children": [
+            {
+              "label": "تسرب الضوء",
+              "href": "/services/isik-sizmasi-onarimi/#sub-1"
+            },
+            {
+              "label": "حشية اللوحة",
+              "href": "/services/isik-sizmasi-onarimi/#sub-2"
+            },
+            {
+              "label": "ضغط الإطار",
+              "href": "/services/isik-sizmasi-onarimi/#sub-3"
+            },
+            {
+              "label": "الإضاءة الخلفية",
+              "href": "/services/isik-sizmasi-onarimi/#sub-4"
+            },
+            {
+              "label": "اختبار الشاشة",
+              "href": "/services/isik-sizmasi-onarimi/#sub-5"
+            }
+          ]
+        },
+        {
+          "label": "إصلاح مفصل الشاشة",
+          "href": "/services/ekran-mentese-tamiri/",
+          "children": [
+            {
+              "label": "استبدال المفصل",
+              "href": "/services/ekran-mentese-tamiri/#sub-1"
+            },
+            {
+              "label": "شد المفصل",
+              "href": "/services/ekran-mentese-tamiri/#sub-2"
+            },
+            {
+              "label": "ضبط الغطاء",
+              "href": "/services/ekran-mentese-tamiri/#sub-3"
+            },
+            {
+              "label": "تذبذب الشاشة",
+              "href": "/services/ekran-mentese-tamiri/#sub-4"
+            },
+            {
+              "label": "إصلاح الهيكل",
+              "href": "/services/ekran-mentese-tamiri/#sub-5"
+            }
+          ]
+        },
+        {
+          "label": "إصلاح الشاشة اللمسية",
+          "href": "/services/dokunmatik-ekran-onarimi/",
+          "children": [
+            {
+              "label": "اللوحة اللمسية",
+              "href": "/services/dokunmatik-ekran-onarimi/#sub-1"
+            },
+            {
+              "label": "الزجاج اللمسي",
+              "href": "/services/dokunmatik-ekran-onarimi/#sub-2"
+            },
+            {
+              "label": "المعايرة",
+              "href": "/services/dokunmatik-ekran-onarimi/#sub-3"
+            },
+            {
+              "label": "استجابة اللمس",
+              "href": "/services/dokunmatik-ekran-onarimi/#sub-4"
+            },
+            {
+              "label": "اختبار الشاشة",
+              "href": "/services/dokunmatik-ekran-onarimi/#sub-5"
+            }
+          ]
+        },
+        {
+          "label": "صيانة شاشة اللابتوب",
+          "href": "/services/laptop-ekran-bakimi/",
+          "children": [
+            {
+              "label": "تنظيف الشاشة",
+              "href": "/services/laptop-ekran-bakimi/#sub-1"
+            },
+            {
+              "label": "تنظيف الغبار",
+              "href": "/services/laptop-ekran-bakimi/#sub-2"
+            },
+            {
+              "label": "فحص اللوحة",
+              "href": "/services/laptop-ekran-bakimi/#sub-3"
+            },
+            {
+              "label": "فحص الكابل",
+              "href": "/services/laptop-ekran-bakimi/#sub-4"
+            },
+            {
+              "label": "صيانة المفصل",
+              "href": "/services/laptop-ekran-bakimi/#sub-5"
+            }
+          ]
+        },
+        {
+          "label": "استبدال اللوحة المكسورة",
+          "href": "/services/kirik-panel-degisimi/",
+          "children": [
+            {
+              "label": "لوحة متشققة",
+              "href": "/services/kirik-panel-degisimi/#sub-1"
+            },
+            {
+              "label": "لوحة LCD مكسورة",
+              "href": "/services/kirik-panel-degisimi/#lcd"
+            },
+            {
+              "label": "لوحة LED مكسورة",
+              "href": "/services/kirik-panel-degisimi/#led"
+            },
+            {
+              "label": "فك وتركيب اللوحة",
+              "href": "/services/kirik-panel-degisimi/#sub-4"
+            },
+            {
+              "label": "إصلاح كسر الزجاج",
+              "href": "/services/kirik-panel-degisimi/#sub-5"
+            }
+          ]
+        },
+        {
+          "label": "إصلاح شاشة اللابتوب",
+          "href": "/services/laptop-ekran-tamiri/",
+          "children": [
+            {
+              "label": "استبدال الشاشة",
+              "href": "/services/laptop-ekran-tamiri/#sub-1"
+            },
+            {
+              "label": "إصلاح تسرب الضوء",
+              "href": "/services/laptop-ekran-tamiri/#sub-2"
+            },
+            {
+              "label": "استبدال اللوحة المكسورة",
+              "href": "/services/laptop-ekran-tamiri/#sub-3"
+            },
+            {
+              "label": "إصلاح الشاشة اللمسية",
+              "href": "/services/laptop-ekran-tamiri/#sub-4"
+            },
+            {
+              "label": "إصلاح مفصل الشاشة",
+              "href": "/services/laptop-ekran-tamiri/#sub-5"
+            }
+          ]
+        },
+        {
+          "label": "استبدال شاشة اللابتوب",
+          "href": "/services/laptop-ekran-degisimi/",
+          "children": [
+            {
+              "label": "اختيار اللوحة الأصلية",
+              "href": "/services/laptop-ekran-degisimi/#sub-1"
+            },
+            {
+              "label": "استبدال لوحة LED",
+              "href": "/services/laptop-ekran-degisimi/#led"
+            },
+            {
+              "label": "استبدال لوحة IPS",
+              "href": "/services/laptop-ekran-degisimi/#ips"
+            },
+            {
+              "label": "لصق الشاشة",
+              "href": "/services/laptop-ekran-degisimi/#sub-4"
+            },
+            {
+              "label": "اختبار اللوحة",
+              "href": "/services/laptop-ekran-degisimi/#sub-5"
+            }
+          ]
+        },
+        {
+          "label": "إصلاح بقع وخدوش الشاشة",
+          "href": "/services/ekran-leke-ve-cizik-onarimi/",
+          "children": [
+            {
+              "label": "تنظيف البقع",
+              "href": "/services/ekran-leke-ve-cizik-onarimi/#sub-1"
+            },
+            {
+              "label": "خدش سطحي",
+              "href": "/services/ekran-leke-ve-cizik-onarimi/#sub-2"
+            },
+            {
+              "label": "خدش عميق",
+              "href": "/services/ekran-leke-ve-cizik-onarimi/#sub-3"
+            },
+            {
+              "label": "تلميع اللوحة",
+              "href": "/services/ekran-leke-ve-cizik-onarimi/#sub-4"
+            },
+            {
+              "label": "العناية بالسطح",
+              "href": "/services/ekran-leke-ve-cizik-onarimi/#sub-5"
+            }
+          ]
+        },
+        {
+          "label": "استبدال كابل فليكس الشاشة",
+          "href": "/services/ekran-flex-kablo-degisimi/",
+          "children": [
+            {
+              "label": "كابل فليكس",
+              "href": "/services/ekran-flex-kablo-degisimi/#sub-1"
+            },
+            {
+              "label": "كابل الشاشة",
+              "href": "/services/ekran-flex-kablo-degisimi/#sub-2"
+            },
+            {
+              "label": "إصلاح الموصل",
+              "href": "/services/ekran-flex-kablo-degisimi/#sub-3"
+            },
+            {
+              "label": "اختبار الكابل",
+              "href": "/services/ekran-flex-kablo-degisimi/#sub-4"
+            },
+            {
+              "label": "انقطاع الصورة",
+              "href": "/services/ekran-flex-kablo-degisimi/#sub-5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "عنا",
+      "href": "/about/",
+      "type": "about",
+      "children": [
+        {
+          "label": "اتصل بنا",
+          "href": "/contact/"
+        },
+        {
+          "label": "معلومات عنا",
+          "href": "/about/"
+        },
+        {
+          "label": "الأخبار والمستجدات",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "جميع الصفقات",
+      "href": "/services/",
+      "type": "allTrades"
+    }
+  ],
+  "footer": [
+    {
+      "label": "إصلاحات الطوارئ",
+      "href": "/services/"
+    },
+    {
+      "label": "خدماتنا",
+      "href": "/services/"
+    },
+    {
+      "label": "معلومات عنا",
+      "href": "/about/"
+    },
+    {
+      "label": "أخبار",
+      "href": "/blog/"
+    },
+    {
+      "label": "اتصل بنا",
+      "href": "/contact/"
+    }
+  ]
+}

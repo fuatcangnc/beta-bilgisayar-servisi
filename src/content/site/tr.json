@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "Beta Bilgisayar Servisi | Kadıköy'de Laptop Ekran Tamiri",
+    "description": "Kadıköy'de laptop ekran tamiri: panel değişimi, ekran kablosu ve menteşe onarımı. Arızayı birlikte tespit edip randevu ile ilerliyoruz.",
+    "locale": "tr_TR"
+  },
+  "topbar": {
+    "notice": "Ekran arızaları için randevu",
+    "hours": "Haftanın 7 günü açık"
+  },
+  "nav": {
+    "emergency": "Acil Ekran Arızaları",
+    "repairs": "Ekran Tamiri",
+    "renovations": "Panel Değişimi",
+    "landlords": "Bireysel Müşteriler",
+    "commercial": "Kurumsal",
+    "about": "Hakkımızda",
+    "allTrades": "Tüm Hizmetler",
+    "openMenu": "Menüyü aç",
+    "primary": "Birincil"
+  },
+  "promo": {
+    "strong": "Önce tespit, sonra onarım.",
+    "text": "Laptopunuzun ekranını getirin, durumu birlikte konuşalım."
+  },
+  "actions": {
+    "call": "Bizi arayın",
+    "booking": "Randevu iste",
+    "viewServices": "Tüm hizmetlerimizi görün",
+    "readArticle": "Yazıyı oku",
+    "viewAllArticles": "Tüm yazıları gör",
+    "subscribe": "Abone ol",
+    "contact": "Bize ulaşın",
+    "backHome": "Ana sayfaya dön",
+    "sendRequest": "İstek gönder",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "Beta Bilgisayar Servisi.\nKadıköy, İstanbul.",
+    "text": "Laptop ekran tamiri: panel değişimi, ekran kablosu ve menteşe onarımı.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "Şu konuda yardım istiyorum",
+    "formValue": "ekran",
+    "formCta": "Randevu iste",
+    "features": [
+      {
+        "label": "Ekran Arıza Tespiti"
+      },
+      {
+        "label": "Panel Değişimi"
+      },
+      {
+        "label": "Kablo ve Menteşe Onarımı"
+      },
+      {
+        "label": "Kadıköy'de Atölye"
+      }
+    ]
+  },
+  "services": {
+    "label": "HİZMETLERİMİZ",
+    "title": "Laptop ekranında uzman onarım",
+    "intro": "Kırık panelden görüntü vermeyen ekrana kadar, laptop ekranıyla ilgili işler için tek ekip.",
+    "explore": "İncele",
+    "empty": "Aradığınız ekran sorununu göremiyor musunuz?",
+    "emptyCta": "Tüm hizmetlerimizi görün",
+    "badge": "Hizmet",
+    "whatWeDo": "ne yapıyoruz",
+    "whatToExpect": "Süreç nasıl işliyor?",
+    "bookTitle": "Servis randevusu alın",
+    "bookText": "Ekran sorununuzu anlatın; uygun gün ve saati birlikte belirleyelim."
+  },
+  "emergency": {
+    "title": "Ekranınız mı gitti?\nburadayız",
+    "text": "Kırık veya görüntü vermeyen ekran için bize ulaşın. Şimdi arayın",
+    "textStrong": "hemen randevu oluşturalım.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "Atölyede laptop ekranı onarımı"
+  },
+  "testimonials": {
+    "label": "YORUMLAR",
+    "title": "Müşteri yorumları",
+    "intro": "Yorumlar eklendikçe burada yer alacak.",
+    "introStrong": "",
+    "introAfter": "",
+    "items": []
+  },
+  "stats": {
+    "title": "Süreç adımlarımız",
+    "items": [
+      {
+        "value": "1",
+        "text": "Ekran arızasını dinliyor, belirtileri not ediyoruz.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "2",
+        "text": "Cihazı açıp panel, kablo ve menteşeyi kontrol ediyoruz.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "3",
+        "text": "Onarımı anlatıp randevu ile teslim ediyoruz.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "PANEL",
+        "note": "Değişim"
+      },
+      {
+        "name": "KABLO",
+        "note": "Onarım"
+      },
+      {
+        "name": "MENTEŞE",
+        "note": "Onarım"
+      },
+      {
+        "name": "KASA",
+        "note": "Kontrol"
+      },
+      {
+        "name": "TEST",
+        "note": "Görüntü testi"
+      },
+      {
+        "name": "TESLİM",
+        "note": "Randevu ile"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "Kadıköy\nİstanbul",
+    "title": "Hizmet verdiğimiz yer",
+    "text": "Başlamaya hazır mısınız? Semtinizi girin veya",
+    "linkLabel": "tüm bilgileri görün",
+    "linkHref": "/locations/",
+    "placeholder": "Semt veya mahalle girin",
+    "cta": "Ara",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "Kadıköy'deki atölyemiz",
+    "badge": "Hizmet bölgesi",
+    "intro": "Atölyemiz Kadıköy'de. İstanbul içinden laptopunuzu getirebilir, adresi birlikte netleştirebiliriz.",
+    "areas": "Hizmet bölgesi",
+    "servicesIn": "{place}'da sunduğumuz hizmetler",
+    "whereWeOffer": "{service} nerede yapılır?",
+    "faq": "Sık sorulan sorular",
+    "directions": "Yol tarifi ve adres",
+    "all": "Tümünü gör",
+    "postcode": "Semt veya mahalle girin",
+    "search": "Ara",
+    "bandTitle": "Kadıköy merkezli, İstanbul'a açık"
+  },
+  "why": {
+    "eyebrow": "NEDEN BETA BİLGİSAYAR SERVİSİ?",
+    "title": "Ekran sorununda yanınızdayız",
+    "items": [
+      {
+        "title": "Ekran odaklı servis",
+        "text": "Laptop ekranı üzerine çalışıyoruz; panel, kablo ve menteşe aynı yerde bakılır.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Önce tespit",
+        "text": "Onarımdan önce arızayı anlatır, ne yapılacağını sade bir dille açıklarız.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "Randevu ile ilerleme",
+        "text": "Cihazı bıraktığınızda teslim için gün ve saat birlikte belirlenir.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Değişen parçayı görürsünüz",
+        "text": "Sökülen paneli veya kabloyu teslimde gösteririz.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Ekran değişiminde önce tespit",
+    "text": "Laptopunuzun ekranını getirin; sorun panelde mi, kabloda mı, menteşede mi birlikte belirleyelim.",
+    "note": "Randevu ile çalışıyoruz.",
+    "cta": "BİLGİ ALIN",
+    "badgeTop": "ADIM",
+    "badgeBig": "1",
+    "badgeBottom": "TESPİT",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "Yeni takılmış laptop ekran paneli"
+  },
+  "blog": {
+    "title": "Bilgi ve ipuçları",
+    "text": "Laptop ekranı bakımı ve arıza belirtileri üzerine notlar. Beta Bilgisayar Servisi ile güncel kalın.",
+    "cta": "Tüm yazıları gör",
+    "read": "Yazıyı oku",
+    "readTime": "dk okuma",
+    "empty": "Henüz yazı yok."
+  },
+  "finalCta": {
+    "title": "Ekran tamiri için buradayız",
+    "text": "Laptopunuzu Kadıköy'deki atölyemize getirin. Şimdi arayın",
+    "textStrong": "randevunuzu oluşturalım.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "Beta Bilgisayar Servisi'ni arayan müşteri"
+  },
+  "contact": {
+    "label": "İLETİŞİM",
+    "title": "Servis randevusu alın",
+    "intro": "Ekran sorununuzu anlatın. Uygun gün ve saati birlikte belirleyelim.",
+    "form": {
+      "name": "Adınız",
+      "phone": "Telefon numarası",
+      "email": "E-posta adresi",
+      "postcode": "Semt / mahalle",
+      "service": "Hangi konuda yardım istiyorsunuz?",
+      "message": "Ekran sorununu anlatın",
+      "submit": "İstek gönder",
+      "note": "Bu bilgileri yalnızca randevunuz için kullanırız."
+    },
+    "details": [
+      {
+        "label": "Telefon",
+        "value": "—"
+      },
+      {
+        "label": "E-posta",
+        "value": "—"
+      },
+      {
+        "label": "Ofis",
+        "value": "Kadıköy, İstanbul"
+      },
+      {
+        "label": "Saatler",
+        "value": "Haftanın 7 günü"
+      }
+    ]
+  },
+  "about": {
+    "label": "HAKKIMIZDA",
+    "title": "Laptop ekranı için tek adres",
+    "intro": "Kadıköy'deki atölyemizde yalnızca laptop ekranı üzerine çalışıyoruz. Ekran çatladığında, karardığında ya da hiç açılmadığında laptopu bize getirin; arızayı tespit edip paneli, kabloyu veya menteşeyi yerinde onarıyoruz.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "Laptop ekranı onarımı için gelen teknisyen",
+    "values": [
+      {
+        "title": "Tek atölye, tek ekip",
+        "text": "Panel değişimi, ekran kablosu, menteşe ve çerçeve işlerinin hepsi aynı yerde yapılır. Cihazınızı bir başka servise göndermek zorunda kalmazsınız."
+      },
+      {
+        "title": "Başlamadan önce bilgi",
+        "text": "Arıza tespitini yapıp neyin değişeceğini ve ne kadar süreceğini önce anlatıyoruz. Onay vermeden işleme başlamıyoruz."
+      },
+      {
+        "title": "Temiz, düzenli, saygılı",
+        "text": "Cihazınızı teslim aldığımız gibi geri veriyoruz. Vida, kablo ve çerçeve eksiksiz takılır; ekran tozdan arındırılıp test edilir."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "7",
+        "text": "Haftanın her günü açık atölye"
+      },
+      {
+        "value": "4",
+        "text": "Ekran onarımında dört adım"
+      },
+      {
+        "value": "1",
+        "text": "Arıza tespiti için tek randevu"
+      },
+      {
+        "value": "0",
+        "text": "Gereksiz parça değişimi"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "HİZMETLERİMİZ",
+      "title": "Laptop ekranı için tüm işlemler",
+      "intro": "Her onarımı kendi teknisyenimiz yapıyor. Neyin değişeceğini, sürenin ne kadar olduğunu ve cihazınızın ne zaman hazır olacağını görmek için bir işlem seçin."
+    },
+    "blog": {
+      "label": "HABER",
+      "title": "Haberler ve güncellemeler",
+      "intro": "Ekran arızaları ve laptop bakımı üzerine kısa notlar."
+    },
+    "about": {
+      "label": "HAKKIMIZDA",
+      "title": "Beta Bilgisayar Servisi Hakkında",
+      "intro": "Kadıköy'de laptop ekran tamiri üzerine çalışan bir atölye."
+    },
+    "contact": {
+      "label": "İLETİŞİM",
+      "title": "Bize ulaşın",
+      "intro": "Arayın, e-posta gönderin veya formu doldurun; en kısa sürede size dönüş yaparız."
+    },
+    "search": {
+      "label": "ARA",
+      "title": "Ara",
+      "intro": "Bir hizmet, bir not veya bir sayfa bulun."
+    },
+    "locations": {
+      "label": "HİZMET ALANLARI",
+      "title": "Hizmet verdiğimiz alanlar",
+      "intro": "Kadıköy merkezli atölye, İstanbul'un her yakasına ulaşım."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "Haberler, güncellemeler ve duyurular için kaydolun",
+    "emailPlaceholder": "E-posta adresi",
+    "subscribe": "Abone ol",
+    "address": "Beta Bilgisayar Servisi\nKadıköy\nİstanbul",
+    "columns": [
+      {
+        "title": "Acil Ekran Sorunları",
+        "links": [
+          {
+            "label": "Ekran çerçevesi tamiri",
+            "href": "/services/ekran-cercevesi-tamiri/"
+          },
+          {
+            "label": "Ekran görüntü sorunu",
+            "href": "/services/ekran-goruntu-sorunu/"
+          },
+          {
+            "label": "Işık sızması onarımı",
+            "href": "/services/isik-sizmasi-onarimi/"
+          },
+          {
+            "label": "Ekran menteşe tamiri",
+            "href": "/services/ekran-mentese-tamiri/"
+          },
+          {
+            "label": "Dokunmatik ekran onarımı",
+            "href": "/services/dokunmatik-ekran-onarimi/"
+          },
+          {
+            "label": "Laptop ekran bakımı",
+            "href": "/services/laptop-ekran-bakimi/"
+          },
+          {
+            "label": "Kırık panel değişimi",
+            "href": "/services/kirik-panel-degisimi/"
+          },
+          {
+            "label": "Laptop ekran tamiri",
+            "href": "/services/laptop-ekran-tamiri/"
+          },
+          {
+            "label": "Laptop ekran değişimi",
+            "href": "/services/laptop-ekran-degisimi/"
+          },
+          {
+            "label": "Ekran leke ve çizik onarımı",
+            "href": "/services/ekran-leke-ve-cizik-onarimi/"
+          },
+          {
+            "label": "Ekran flex kablo değişimi",
+            "href": "/services/ekran-flex-kablo-degisimi/"
+          },
+          {
+            "label": "Tüm ekran hizmetleri",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Hizmetlerimiz",
+        "links": [
+          {
+            "label": "Ekran çerçevesi tamiri",
+            "href": "/services/ekran-cercevesi-tamiri/"
+          },
+          {
+            "label": "Ekran görüntü sorunu",
+            "href": "/services/ekran-goruntu-sorunu/"
+          },
+          {
+            "label": "Işık sızması onarımı",
+            "href": "/services/isik-sizmasi-onarimi/"
+          },
+          {
+            "label": "Ekran menteşe tamiri",
+            "href": "/services/ekran-mentese-tamiri/"
+          },
+          {
+            "label": "Dokunmatik ekran onarımı",
+            "href": "/services/dokunmatik-ekran-onarimi/"
+          },
+          {
+            "label": "Laptop ekran bakımı",
+            "href": "/services/laptop-ekran-bakimi/"
+          },
+          {
+            "label": "Kırık panel değişimi",
+            "href": "/services/kirik-panel-degisimi/"
+          },
+          {
+            "label": "Laptop ekran tamiri",
+            "href": "/services/laptop-ekran-tamiri/"
+          },
+          {
+            "label": "Laptop ekran değişimi",
+            "href": "/services/laptop-ekran-degisimi/"
+          },
+          {
+            "label": "Ekran leke ve çizik onarımı",
+            "href": "/services/ekran-leke-ve-cizik-onarimi/"
+          },
+          {
+            "label": "Ekran flex kablo değişimi",
+            "href": "/services/ekran-flex-kablo-degisimi/"
+          }
+        ]
+      },
+      {
+        "title": "Faydalı Bağlantılar",
+        "links": [
+          {
+            "label": "Bize Ulaşın",
+            "href": "/contact/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/about/"
+          },
+          {
+            "label": "Haberler ve Güncellemeler",
+            "href": "/blog/"
+          },
+          {
+            "label": "Servis Süreci",
+            "href": "/about/"
+          },
+          {
+            "label": "Fiyat Bilgisi",
+            "href": "/contact/"
+          },
+          {
+            "label": "Müşteri Hizmetleri",
+            "href": "/contact/"
+          },
+          {
+            "label": "Randevu Alın",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "Tüm Hakları Saklıdır.",
+    "company": "Beta Bilgisayar Servisi | Kadıköy, İstanbul",
+    "network": "Beta Bilgisayar Servisi"
+  },
+  "notFound": {
+    "title": "Bu sayfa bulunamadı",
+    "text": "Aradığınız sayfa burada değil. Taşınmış olabilir veya bağlantı güncelliğini kaybetmiş olabilir.",
+    "home": "Ana sayfaya geri dön"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Ekranınız mı kırıldı?",
+      "text": "Cihazı kapatın, kırık camı bastırmayın ve bizi arayın. Laptopu atölyeye getirin ya da kargo ile gönderin; arızayı tespit edip ekranı onaralım.",
+      "callLabel": "Ekran arızası için bizi arayın",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "Beta teknisyeni ekran arızası çağrısı alıyor"
+    },
+    "repairs": {
+      "label": "TEMEL HİZMETLER",
+      "cta": "Bir teknisyenle konuş"
+    },
+    "about": {
+      "title": "Hakkımızda",
+      "text": "Kadıköy'de laptop ekran tamiri yapıyoruz. Panel değişiminden kablo ve menteşe onarımına kadar işin tamamı kendi atölyemizde, kendi teknisyenimiz tarafından yapılır.",
+      "label": "FAYDALI BAĞLANTILAR",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "Atölyede laptop ekranı onaran Beta teknisyeni"
+    },
+    "allTrades": {
+      "title": "Tek atölye, tek ekip",
+      "text": "Ekranla ilgili ne varsa aynı yerde. İhtiyacınız olan işlemi seçin.",
+      "cta": "Tüm hizmetlerimizi görüntüleyin"
+    }
+  },
+  "search": {
+    "title": "Ara",
+    "intro": "Bir hizmet, bir not veya bir sayfa bulun.",
+    "placeholder": "Hizmetleri ve notları arayın",
+    "label": "Sitede arama yapın",
+    "cta": "Ara",
+    "empty": "Bu aramayla eşleşen hiçbir şey yok. \"Ekran\", \"panel\" veya \"menteşe\" gibi bir sözcük deneyin.",
+    "kindService": "Hizmet",
+    "kindArticle": "Not"
+  },
+  "tagline": "Kadıköy'de laptop ekran tamiri.",
+  "common": {
+    "home": "Ana sayfa",
+    "services": "Hizmetler",
+    "allServices": "Tüm hizmetler",
+    "allOurServices": "Tüm hizmetlerimiz",
+    "repairsIn": "{place} bölgesinde onarım",
+    "inPlace": "{place} bölgesinde",
+    "allOf": "Tüm {service} hizmetleri",
+    "somethingElse": "Başka bir şey",
+    "prevReviews": "Önceki yorumlar",
+    "nextReviews": "Sonraki yorumlar",
+    "rating": "5 üzerinden {rating}",
+    "serviceIn": "{place} bölgesinde {service}"
+  }
+}
