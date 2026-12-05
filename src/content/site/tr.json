@@ -446,6 +446,10 @@
             "href": "/contact/"
           },
           {
+            "label": "Konumlar",
+            "href": "/locations/"
+          },
+          {
             "label": "Randevu Alın",
             "href": "/services/"
           }

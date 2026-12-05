@@ -354,6 +354,10 @@
           "href": "/contact/"
         },
         {
+          "label": "Konumlar",
+          "href": "/locations/"
+        },
+        {
           "label": "Hakkımızda",
           "href": "/about/"
         },

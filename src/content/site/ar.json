@@ -446,6 +446,10 @@
             "href": "/contact/"
           },
           {
+            "label": "المواقع",
+            "href": "/locations/"
+          },
+          {
             "label": "خدمات الشركات",
             "href": "/services/"
           }
