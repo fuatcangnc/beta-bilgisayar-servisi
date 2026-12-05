@@ -354,6 +354,10 @@
           "href": "/contact/"
         },
         {
+          "label": "المواقع",
+          "href": "/locations/"
+        },
+        {
           "label": "معلومات عنا",
           "href": "/about/"
         },
